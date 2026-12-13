@@ -6,6 +6,31 @@
         <description>Most recent updates for TerpScribe.</description>
         <language>en</language>
         <item>
+            <title>Version 1.20</title>
+            <sparkle:version>1.20</sparkle:version>
+            <sparkle:shortVersionString>1.20</sparkle:shortVersionString>
+            <pubDate>Sun, 13 Dec 2026 16:05:00 -0500</pubDate>
+            <description>
+                <![CDATA[
+                <h3>What's New in 1.20:</h3>
+                <ul>
+                    <li><strong>Two Computers on One Subscription:</strong> A subscription now covers two computers instead of one. Both Macs can activate once the second one has 1.20.</li>
+                    <li><strong>Activated Computers on the Account Page:</strong> View the computers using your subscription on the account page and remove any computer to free its slot.</li>
+                    <li><strong>Slimmer Top Row &amp; New Lettering:</strong> The logo, TerpScribe title (now in Roboto Slab), Listening button, and Account menu share one compact row, leaving more room for the transcript.</li>
+                    <li><strong>Log Privacy Fix:</strong> The local technical log file no longer records transcribed phrases — only word counts — and deletes older log files the first time 1.20 opens.</li>
+                    <li><strong>Resilient Sign-In on Lost Connection:</strong> Losing internet mid-session no longer locks the app or falsely reports an expired session; TerpScribe waits and retries until the server responds.</li>
+                    <li><strong>Safer Speech Model Download:</strong> The first-time speech model download now verifies server and file integrity, resumes automatically if interrupted, and cleans up incomplete downloads.</li>
+                    <li><strong>Sign-In Loading Screen Fix:</strong> Fixed an issue where the loading screen could remain visible after signing out and back in.</li>
+                </ul>
+                ]]>
+            </description>
+            <enclosure url="https://github.com/servicios-ai/terpscribe-releases/releases/download/v1.20/TerpScribe-1.20.zip"
+                       length="222500214"
+                       type="application/octet-stream"
+                       sparkle:edSignature="AUC4HBNPyAS22GS4zGUVwe/huhgTU4pWHIPiQtOH+KeEm3k73BOH1DFDZyzRA5xMPbPdxxuIqwarYQvHAEQ/AA==" />
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+        </item>
+        <item>
             <title>Version 1.19</title>
             <sparkle:version>1.19</sparkle:version>
             <sparkle:shortVersionString>1.19</sparkle:shortVersionString>

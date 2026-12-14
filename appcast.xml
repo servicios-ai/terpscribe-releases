@@ -6,6 +6,31 @@
         <description>Most recent updates for TerpScribe.</description>
         <language>en</language>
         <item>
+            <title>Version 1.22</title>
+            <sparkle:version>1.22</sparkle:version>
+            <sparkle:shortVersionString>1.22</sparkle:shortVersionString>
+            <pubDate>Mon, 14 Dec 2026 14:37:00 -0500</pubDate>
+            <description>
+                <![CDATA[
+                <h3>What's New in 1.22:</h3>
+                <ul>
+                    <li><strong>Reference Colors by Type:</strong> Terms you click in the transcript automatically get a color by type in Quick Reference (names, addresses, dates, numbers, and contact details). Terms you type yourself stay gray, any color can still be changed, and it can be turned off in Settings.</li>
+                    <li><strong>Complete Amounts:</strong> Currency signs ($, €, £) and words such as &ldquo;thousand,&rdquo; &ldquo;million,&rdquo; and &ldquo;billion&rdquo; are now highlighted with the number and included when added to Quick Reference.</li>
+                    <li><strong>Smoother Live Scroll &amp; Back to Live Button:</strong> New text no longer pulls the transcript down while you read earlier text or use search, and the Back to Live button appears immediately on scroll up without stuttering.</li>
+                    <li><strong>Missing Sentences in Some Languages Fixed:</strong> Sentences with letters such as ö, ø, å, and æ now appear in German, Swedish, Danish, Finnish, Hungarian, Estonian, Dutch, and French, and names like Björn no longer drop sentences.</li>
+                    <li><strong>Short Answers &amp; Repeated Words Fixed:</strong> Short phrases like &ldquo;Yeah,&rdquo; &ldquo;Bye,&rdquo; &ldquo;Thank you,&rdquo; and &ldquo;Gracias&rdquo; are preserved using voice detection, and natural speaker repetition (such as &ldquo;No, no, no&rdquo; or spelled names) is no longer removed.</li>
+                    <li><strong>For All Interpreters:</strong> Updated the sign-in screen wording to describe TerpScribe as an interpretation assistant for all interpreters.</li>
+                    <li><strong>Sound Meter Click Removed:</strong> Clicking the sound meter or status dot no longer restarts audio capture (pausing and resuming still does).</li>
+                </ul>
+                ]]>
+            </description>
+            <enclosure url="https://github.com/servicios-ai/terpscribe-releases/releases/download/v1.22/TerpScribe-1.22.zip"
+                       length="223571399"
+                       type="application/octet-stream"
+                       sparkle:edSignature="Zg8ghmWsMiC8i/i4HEBfG1kR4WficdVT7061ky/su4mZTaEYfbi9FOtl1cqjzakB2AUh8cjdlUfeQNy1AxkjBA==" />
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+        </item>
+        <item>
             <title>Version 1.21</title>
             <sparkle:version>1.21</sparkle:version>
             <sparkle:shortVersionString>1.21</sparkle:shortVersionString>

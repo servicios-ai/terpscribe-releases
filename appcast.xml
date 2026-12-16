@@ -6,6 +6,31 @@
         <description>Most recent updates for TerpScribe.</description>
         <language>en</language>
         <item>
+            <title>Version 1.24</title>
+            <sparkle:version>1.24</sparkle:version>
+            <sparkle:shortVersionString>1.24</sparkle:shortVersionString>
+            <pubDate>Wed, 16 Dec 2026 13:16:00 -0500</pubDate>
+            <description>
+                <![CDATA[
+                <h3>What's New in 1.24:</h3>
+                <ul>
+                    <li><strong>Forgot Your Password?:</strong> A link on the sign-in screen opens the website page that emails you a password reset link.</li>
+                    <li><strong>Longer, Snappier Quick Reference:</strong> Holds 60 terms instead of 30, places new terms at the top, and no longer pauses the window when adding, deleting, or copying a term.</li>
+                    <li><strong>Colors for Typed Terms &amp; Light Mode:</strong> Manually added terms pick a color by type as you type (with stronger light-mode colors), hover shows cut-off terms in full, and typed terms can be up to 100 characters.</li>
+                    <li><strong>Smarter Divider:</strong> Opens with the transcript as wide as possible and remembers where you drag the divider.</li>
+                    <li><strong>Freeze When Pressing Return Fixed:</strong> Pressing Return while macOS was composing a character (such as an accent) no longer freezes TerpScribe.</li>
+                    <li><strong>Transcription Stalling &amp; Full-List Freeze Fixed:</strong> Moved background memory cleanup off the transcription thread, fixed a freeze when adding to a full Quick Reference list, and preserved leading &ldquo;+&rdquo; / &ldquo;(&rdquo; on clicked phone numbers.</li>
+                    <li><strong>Clearer Confirmation Email:</strong> Resending confirmation from the app now sends the branded TerpScribe email.</li>
+                </ul>
+                ]]>
+            </description>
+            <enclosure url="https://github.com/servicios-ai/terpscribe-releases/releases/download/v1.24/TerpScribe-1.24.zip"
+                       length="223581511"
+                       type="application/octet-stream"
+                       sparkle:edSignature="CekJ/k9z/7lrSa9iQydb31Pzw+gKEKmCQGUln2AbfLS1+v5qrvChz5o0GYwRxWRgN6RmyiYtYfAXl3Q+krLmBQ==" />
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+        </item>
+        <item>
             <title>Version 1.23</title>
             <sparkle:version>1.23</sparkle:version>
             <sparkle:shortVersionString>1.23</sparkle:shortVersionString>

@@ -6,6 +6,28 @@
         <description>Most recent updates for TerpScribe.</description>
         <language>en</language>
         <item>
+            <title>Version 1.25</title>
+            <sparkle:version>1.25</sparkle:version>
+            <sparkle:shortVersionString>1.25</sparkle:shortVersionString>
+            <pubDate>Thu, 17 Dec 2026 13:24:00 -0500</pubDate>
+            <description>
+                <![CDATA[
+                <h3>What's New in 1.25:</h3>
+                <ul>
+                    <li><strong>Choose Your Languages First:</strong> TerpScribe asks for your two languages before your first session.</li>
+                    <li><strong>Fewer [Unclear] Labels:</strong> A quiet speaker is no longer marked [Unclear] just for being quiet. The label now appears only when the transcription itself is uncertain.</li>
+                    <li><strong>Start of Quick Answers Fixed:</strong> When someone spoke right after the previous phrase, the beginning of the new phrase is no longer cut off.</li>
+                    <li><strong>Auto Detect for Languages Removed:</strong> Choosing two languages is more accurate, so TerpScribe now always uses your language pair. If you had Auto Detect on, TerpScribe asks for your languages once after you update. You can change them at any time in Settings.</li>
+                </ul>
+                ]]>
+            </description>
+            <enclosure url="https://github.com/servicios-ai/terpscribe-releases/releases/download/v1.25/TerpScribe-1.25.zip"
+                       length="223584015"
+                       type="application/octet-stream"
+                       sparkle:edSignature="YOwwmoIpbAIvtZDOktYlBaEjgi2Dsy/h8Jh02YpgiiiktoniC51pzqQ9PMJ3Ei2rmiyamgzitVEdPaKeOIGyBw==" />
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+        </item>
+        <item>
             <title>Version 1.24</title>
             <sparkle:version>1.24</sparkle:version>
             <sparkle:shortVersionString>1.24</sparkle:shortVersionString>

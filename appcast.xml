@@ -6,6 +6,33 @@
         <description>Most recent updates for TerpScribe.</description>
         <language>en</language>
         <item>
+            <title>Version 1.27</title>
+            <sparkle:version>1.27</sparkle:version>
+            <sparkle:shortVersionString>1.27</sparkle:shortVersionString>
+            <pubDate>Mon, 21 Dec 2026 10:25:00 -0500</pubDate>
+            <description>
+                <![CDATA[
+                <h3>What's New in 1.27:</h3>
+                <ul>
+                    <li><strong>Choose the Colors of Your Terms:</strong> In Settings, next to &ldquo;Color new terms by type&rdquo;, click Name, Address, Date, Number, or Contact to pick the color new terms of that type get in Quick Reference.</li>
+                    <li><strong>Smoother Motion:</strong> Menus, Settings, search, and notices open with a gentle spring, and a term you click in the transcript flies to its place in Quick Reference. Respects macOS Reduce Motion.</li>
+                    <li><strong>Hold to Clear &amp; Clear Terms Search:</strong> Hold Clear Transcript or Clear Quick References for 2 seconds to delete (letting go earlier deletes nothing), and click &#10005; inside &ldquo;Search terms...&rdquo; to clear your filter.</li>
+                    <li><strong>Numbers With What They Count:</strong> Numbers (including written words like &ldquo;two weeks&rdquo;) are highlighted together with what they count, such as &ldquo;6 semanas&rdquo;, &ldquo;3 fractured ribs&rdquo;, or &ldquo;5:40 p.m.&rdquo;, so one click saves all of it to Quick Reference.</li>
+                    <li><strong>Copy With Highlighting:</strong> The copy button now keeps the highlighting when you paste into Word, email, and similar programs.</li>
+                    <li><strong>More Room &amp; Line Marking:</strong> The logo row is gone (Listening is next to the gear, Account is at the bottom left), and clicking a line marks only its timestamp in green.</li>
+                    <li><strong>Languages:</strong> TerpScribe now offers nine languages: Dutch, English, French, German, Greek, Italian, Polish, Portuguese, and Spanish. If you used another language, TerpScribe asks you to choose again.</li>
+                    <li><strong>Transcription &amp; Highlighting Fixes:</strong> Fewer translated short phrases, fewer false [Unclear] labels, no invented thank-yous during pauses, better US addresses in Spanish sentences, fewer false addresses, ordinary German nouns no longer highlighted as names, and more dates recognized.</li>
+                    <li><strong>UI &amp; Color Fixes:</strong> Fixed stuck text selection after menus, Quick Reference cut-off and lost first click after resizing, and made Quick Reference colors easier to tell apart in light and dark mode.</li>
+                </ul>
+                ]]>
+            </description>
+            <enclosure url="https://github.com/servicios-ai/terpscribe-releases/releases/download/v1.27/TerpScribe-1.27.zip"
+                       length="223672373"
+                       type="application/octet-stream"
+                       sparkle:edSignature="ecEj594c6bM9djmXlXUTtO5H+ypKBREaCOdbzjukNCdczYCH+cQa0qsVnAZMEt8mxecv06TsbSGw5H1ScEUzAA==" />
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+        </item>
+        <item>
             <title>Version 1.25</title>
             <sparkle:version>1.25</sparkle:version>
             <sparkle:shortVersionString>1.25</sparkle:shortVersionString>

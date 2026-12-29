@@ -6,6 +6,25 @@
         <description>Most recent updates for TerpScribe.</description>
         <language>en</language>
         <item>
+            <title>Version 1.28</title>
+            <sparkle:version>1.28</sparkle:version>
+            <sparkle:shortVersionString>1.28</sparkle:shortVersionString>
+            <pubDate>Tue, 29 Dec 2026 18:26:10 -0500</pubDate>
+            <description>
+                <![CDATA[
+                <h3>What's New in 1.28:</h3>
+                <ul>
+                    <li><strong>Faster Transcription:</strong> Each phrase is transcribed almost twice as fast, so the text appears sooner after someone pauses.</li>
+                </ul>
+                ]]>
+            </description>
+            <enclosure url="https://github.com/servicios-ai/terpscribe-releases/releases/download/v1.28/TerpScribe-1.28.zip"
+                       length="223673576"
+                       type="application/octet-stream"
+                       sparkle:edSignature="thgrtwV79N/DgRx5czp4unHIi9R5iDvDoNHUpnStJZA+HNtDEiFq0NIOvX/bMIuUhEv4df0XMU1aMC05TnGIAg==" />
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+        </item>
+        <item>
             <title>Version 1.27</title>
             <sparkle:version>1.27</sparkle:version>
             <sparkle:shortVersionString>1.27</sparkle:shortVersionString>
